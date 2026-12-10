@@ -20,6 +20,8 @@ One tap starts the day, your overtime balance is always in view, and vacation, s
 - **Time off** — vacation taken, planned and free, carry-over with expiry, vacation years you can correct, sick days, time off in lieu, bridge days; public holidays for every German federal state.
 - **Places and goals** — home office, office, on the road; quotas such as "at least 2 office days a week" with forecast.
 - **Timesheets** — monthly timesheet as PDF or CSV, automatic monthly reports, past months on request.
+- **Absences in your calendar** — on the iPhone, your vacation, sick leave and other absences go into a calendar of your choice as all-day events and stay up to date (4Work Pro, from version 1.3).
+- **Reports saved automatically** — at the start of each month, 4Work saves the reports of the month just finished to your Nextcloud, iCloud Drive or the Files app (on the Mac: a folder you choose); optional folder per year (4Work Pro, from version 1.4).
 - **Backup**, widgets, Shortcuts and Siri.
 - **iPhone, iPad, Mac and iPhone Duo** — one app on all of them (from version 1.1); on iPhone Duo it has its own layout for the fold.
 
@@ -34,7 +36,9 @@ One tap starts the day, your overtime balance is always in view, and vacation, s
 
 ## Changelog
 
-- **1.2** — reminder to clock in: on workdays without time off, 4Work reminds you at a time you choose if you have not clocked in yet, and you can clock in right from the notification; set on each device. Version 1.2 for the Mac is in review.
+- **1.4** — reports saved automatically (4Work Pro): at the start of each month, 4Work saves the reports of the month just finished to your Nextcloud (you sign in once on your own Nextcloud's page; any folder, optionally a folder per year), iCloud Drive or the Files app; on the Mac to a folder you choose. "Share Now" saves the last finished month at once. Version 1.4 for iPhone, iPad and Mac is in review.
+- **1.3** — absences in your calendar (iPhone, 4Work Pro): vacation, sick leave and other absences as all-day events in a calendar of your choice; sick leave can appear neutrally as "Absent".
+- **1.2** — reminder to clock in: on workdays without time off, 4Work reminds you at a time you choose if you have not clocked in yet, and you can clock in right from the notification; set on each device. Version 1.2 for the Mac is live.
 - **1.1.1** — new Shortcut "Start or stop work": starts the time clock when it is stopped and stops it while it runs; works with Siri and from the Shortcuts app, on iPhone also from the Action button, on the Mac also from Spotlight.
 - **1.1** — 4Work for iPad, Mac and iPhone Duo.
 - **1.0** — first release for iPhone.
