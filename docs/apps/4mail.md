@@ -6,7 +6,7 @@
 
 Private, shop, club, support — all aliases of one account. 4Mail turns each address and each folder into a pigeonhole on your overview: a virtual mailbox with its own name, colour and rules that shows only what belongs to it. One account, but it feels like many separate mailboxes. Every reply goes out from the address the mail was sent to. No server in between: your mail travels only between your provider and your device.
 
-*In review at the App Store.* · [Website](https://4mail.app.robspace.de)
+*Now in the [App Store](https://apps.apple.com/app/4mail-by-robspace/id6819406874) (iPhone, iPad and Mac).* · [Website](https://4mail.app.robspace.de)
 
 ---
 
@@ -28,7 +28,7 @@ Providers do not tell apps about your aliases over IMAP, so you enter them once 
 
 | | |
 |---|---|
-| **Platform** | iPhone, iPad, Mac |
+| **Platform** | iPhone, iPad, Mac (iOS 26, iPadOS 26 or macOS 26 or later) |
 | **Mail accounts** | IMAP (such as iCloud Mail, Fastmail, GMX, web.de, T-Online, Posteo, mailbox.org) and Microsoft (Outlook.com, Hotmail, Microsoft 365) |
 | **Languages** | English, German, French, Spanish, Italian |
 | **Price** | Free for 30 days with the full app; then 4Mail Pro as monthly or yearly subscription or one-time purchase |
