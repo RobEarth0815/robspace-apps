@@ -163,7 +163,7 @@ Not sure if it's a bug? Want to ask "how do you use 4Budget for X?" Want to shar
 
 ## What happens after you post
 
-I'm a solo developer in Hofheim am Taunus, Germany. I read everything that comes in here, usually within a day or two — sometimes faster, occasionally a bit slower if I'm deep in another release. Here's what to expect:
+I'm a solo developer in Germany. I read everything that comes in here, usually within a day or two — sometimes faster, occasionally a bit slower if I'm deep in another release. Here's what to expect:
 
 - **Bug reports** get triaged with a `status:needs-triage` label first, then either move to `status:investigating`, `status:planned`, `status:duplicate`, `status:cant-reproduce`, or `status:wont-fix` with a comment explaining why.
 - **Feature requests** are read carefully but answered honestly: not everything makes the cut, because the apps stay simple by design. A "no, because…" is a real answer, not a rejection of you.
@@ -192,7 +192,7 @@ Issues and discussions on this repo are **public**. Assume anything you post can
 
 ## About robspace
 
-The robspace apps are built by **Robert Poetzsch**, a solo developer based in Hofheim am Taunus, Germany. The brand is *robspace*; the developer name on the App Store is *Robert Poetzsch*.
+The robspace apps are built by **Robert Poetzsch**, a solo developer based in Germany. The brand is *robspace*; the developer name on the App Store is *Robert Poetzsch*.
 
 - 🌐 Website: [robspace.de](https://robspace.de)
 - 📧 Direct support: [support@robspace.de](mailto:support@robspace.de) — for anything that doesn't belong in public (license issues, data privacy questions, business inquiries)
