@@ -4,9 +4,9 @@
 
 **Your whole mailbox, at every point in time.**
 
-Backup4Mail is a Mac app that copies complete IMAP mailboxes from your mail server into a folder you choose: on your Mac, an external drive or a NAS. After the first backup it fetches only what has changed. Every backup becomes a point in time you can travel back to, restore and export.
+Backup4Mail is an app for Mac and Windows that copies complete IMAP mailboxes from your mail server into a folder you choose: on your computer, an external drive or a NAS. After the first backup it fetches only what has changed. Every backup becomes a point in time you can travel back to, restore and export.
 
-*Now in the [Mac App Store](https://apps.apple.com/app/id6830320427).* · [Website](https://backup4mail.app.robspace.de)
+*Now in the [Mac App Store](https://apps.apple.com/app/id6830320427) and the [Microsoft Store](https://apps.microsoft.com/detail/9P935B4MMBQR).* · [Website](https://backup4mail.app.robspace.de)
 
 ---
 
@@ -18,6 +18,7 @@ Backup4Mail is a Mac app that copies complete IMAP mailboxes from your mail serv
 - **Schedules** — every backup job has its own schedule: hourly, daily at a set time, weekly or manual only. From the menu bar, Backup4Mail keeps working with the window closed.
 - **Read-only backups** — backing up only reads. Nothing on your mail server is marked as read, moved or deleted.
 - **Time travel** — drag along the timeline and see your mailbox exactly as it was: folders, mails, read and flagged status. New, since-deleted and moved mails are marked. Search covers subject, sender, recipient and preview across all points in time.
+- **Search across folders and vaults** *(Windows, from version 1.2)* — search this folder, the whole vault or all vaults, including mails deleted long ago. Each match shows where the mail was and when. Searched: subject, sender, recipients and the start of the text, not the full text and not attachments.
 - **Restore** — restore a whole point in time or chosen folders into the original account or a different one. A dry run shows beforehand how many mails are already there, so nothing arrives twice. Flags and dates are kept.
 - **Export and import** — export any point in time as MBOX, EML folder, Maildir, PST (beta) or HTML archive, a searchable offline website that opens in any browser. Import from MBOX, EML, Maildir, PST (beta) and Apple Mail folders. Verify checks every mail against its SHA-256 fingerprint.
 - **Sample mailbox** — explore every screen with fictional mail before adding your own account.
@@ -26,13 +27,13 @@ Backup4Mail is a Mac app that copies complete IMAP mailboxes from your mail serv
 
 | | |
 |---|---|
-| **Platform** | Mac |
-| **Minimum** | macOS 26 |
+| **Platform** | Mac, Windows |
+| **Minimum** | macOS 26 · Windows 11 |
 | **Category** | Utilities |
 | **Mail accounts** | IMAP (password or app password) and Microsoft (Outlook.com, Hotmail, Live, Microsoft 365) |
-| **Price** | Free download with the full app for 30 days; then Backup4Mail Pro (monthly or yearly subscription, or one-time purchase) for new backups and time travel. Restoring, exporting and verifying always stay free. Family Sharing with every purchase |
+| **Price** | Free download with the full app for 30 days; then Backup4Mail Pro (Mac: monthly or yearly subscription, or one-time purchase; Windows: one-time purchase) for new backups and time travel. Restoring, exporting and verifying always stay free. Family Sharing with every purchase on the Mac |
 | **Languages** | English, German, French, Spanish, Italian |
-| **Privacy** | No robspace server, no analytics, no tracking, no ads; passwords stay in your Mac's keychain |
+| **Privacy** | No robspace server, no analytics, no tracking, no ads; passwords stay on your computer: in your Mac's keychain or the Windows Credential Manager |
 
 <sub>Microsoft, Outlook, Hotmail and Microsoft 365 are trademarks of the Microsoft group of companies. Gmail is a trademark of Google LLC. Apple Mail is a trademark of Apple Inc. Thunderbird is a trademark of the Mozilla Foundation. Backup4Mail is an independent app by robspace and is not affiliated with Microsoft, Google or Mozilla.</sub>
 
